@@ -9,6 +9,10 @@
     {
       "source": "/ow/:path*",
       "destination": "https://api.openweathermap.org/:path*"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/index.html"
     }
   ]
 }
