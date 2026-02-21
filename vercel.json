@@ -1,0 +1,14 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/airkorea/:path*",
+      "destination": "https://apis.data.go.kr/:path*"
+    },
+    {
+      "source": "/ow/:path*",
+      "destination": "https://api.openweathermap.org/:path*"
+    }
+  ]
+}
